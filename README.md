@@ -44,5 +44,4 @@ This script takes user input and generates a small text file based on the answer
 
 
 
-```bash
 chmod +x *.sh
